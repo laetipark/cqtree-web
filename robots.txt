@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://laetipark.github.io/cqtree-web/sitemap.xml
