@@ -155,6 +155,10 @@
     {"term":"서부","name":"서부의 총잡이","category":"특수 스킬","aliases":[],"fromCatalog":true,"description":"헌터의 특수 스킬입니다.","display":"서부의 총잡이","scope":"skill"},
     {"term":"연막탄","name":"NS-17 연막탄","category":"특수 스킬","aliases":[],"fromCatalog":true,"description":"헌터의 특수 스킬입니다.","display":"NS-17 연막탄","scope":"skill"},
     {"term":"맹독","name":"맹독 바르기","category":"특수 스킬","aliases":[],"fromCatalog":true,"description":"아처의 특수 스킬입니다.","display":"맹독 바르기","scope":"skill"},
+    {"term":"폭풍","name":"회전 폭풍","category":"특수 스킬","aliases":[],"fromCatalog":true,"description":"워리어의 특수 스킬입니다.","display":"회전 폭풍","scope":"skill"},
+    {"term":"칼날","name":"춤추는 칼날","category":"특수 스킬","aliases":[],"fromCatalog":true,"description":"워리어의 특수 스킬입니다.","display":"춤추는 칼날","scope":"skill"},
+    {"term":"불꽃","name":"불꽃비","category":"특수 스킬","aliases":[],"fromCatalog":true,"description":"아처의 특수 스킬입니다.","display":"불꽃비","scope":"skill"},
+    {"term":"분노","name":"여신의 분노","category":"특수 스킬","aliases":[],"fromCatalog":true,"description":"프리스트의 특수 스킬입니다.","display":"여신의 분노","scope":"skill"},
     {"term":"공방","name":"공격/방어","category":"장비·개조","description":"","aliases":[],"fromCatalog":true,"display":"공격/방어"}
   ],
   "skills": [

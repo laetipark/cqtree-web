@@ -69,7 +69,10 @@
       "pandoraId": "tian_mo",
       "contentRatings": {
         "challenge": "OP",
-        "total_war": "OP"
+        "colosseum": "B+",
+        "arena": "B+",
+        "total_war": "OP",
+        "raid": "B+"
       },
       "allContentRatings": {
         "challenge": "OP",
@@ -205,6 +208,7 @@
         "challenge": "A",
         "colosseum": "A+",
         "arena": "A+",
+        "total_war": "B",
         "raid": "A+"
       },
       "allContentRatings": {
@@ -589,7 +593,8 @@
       "pandoraId": "griffith",
       "contentRatings": {
         "colosseum": "A+",
-        "arena": "A+"
+        "arena": "A+",
+        "raid": "B+"
       },
       "allContentRatings": {
         "challenge": "F",
@@ -724,7 +729,8 @@
       "hasBookNotes": true,
       "pandoraId": "leonia",
       "contentRatings": {
-        "total_war": "S"
+        "total_war": "S",
+        "raid": "B"
       },
       "allContentRatings": {
         "challenge": "D",
@@ -1201,7 +1207,9 @@
       ],
       "contentRatings": {
         "challenge": "A",
-        "colosseum": "A"
+        "colosseum": "A",
+        "arena": "B",
+        "total_war": "B"
       },
       "allContentRatings": {
         "challenge": "A",
@@ -1353,6 +1361,7 @@
         "challenge": "A",
         "colosseum": "A+",
         "arena": "A+",
+        "total_war": "B",
         "raid": "A+"
       },
       "allContentRatings": {
@@ -1485,6 +1494,8 @@
       ],
       "pandoraId": "the_knight_of_skeleton",
       "contentRatings": {
+        "challenge": "B+",
+        "total_war": "B",
         "raid": "A"
       },
       "allContentRatings": {
@@ -1746,7 +1757,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "seo",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "D",
         "colosseum": "D",
@@ -1868,7 +1881,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "isis",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "D",
@@ -1999,6 +2014,7 @@
       "hasBookNotes": true,
       "pandoraId": "jack",
       "contentRatings": {
+        "challenge": "B+",
         "total_war": "A"
       },
       "allContentRatings": {
@@ -2250,7 +2266,10 @@
       "hasBookNotes": true,
       "pandoraId": "shasha",
       "contentRatings": {
-        "total_war": "A"
+        "colosseum": "B+",
+        "arena": "B+",
+        "total_war": "A",
+        "raid": "B+"
       },
       "allContentRatings": {
         "challenge": "C",
@@ -2371,7 +2390,8 @@
       "hasBookNotes": true,
       "pandoraId": "izuna",
       "contentRatings": {
-        "challenge": "A"
+        "challenge": "A",
+        "total_war": "B"
       },
       "allContentRatings": {
         "challenge": "A",
@@ -2745,7 +2765,9 @@
         }
       ],
       "contentRatings": {
-        "challenge": "A"
+        "challenge": "A",
+        "colosseum": "B",
+        "total_war": "B"
       },
       "allContentRatings": {
         "challenge": "A",
@@ -3257,7 +3279,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "leon",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "C+",
         "colosseum": "F+",
@@ -3378,7 +3402,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "koxinga",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "C+",
@@ -3619,7 +3645,11 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "ares",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B",
+        "colosseum": "B+",
+        "arena": "B+"
+      },
       "allContentRatings": {
         "challenge": "B",
         "colosseum": "B+",
@@ -3886,7 +3916,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "sim_hak-gyu",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "D+",
@@ -4127,7 +4159,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "pius",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B"
+      },
       "allContentRatings": {
         "challenge": "B",
         "colosseum": "F+",
@@ -4247,7 +4281,9 @@
         }
       ],
       "pandoraId": "zato-1",
-      "contentRatings": {},
+      "contentRatings": {
+        "raid": "B"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "C",
@@ -4488,7 +4524,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "asmodeus",
-      "contentRatings": {},
+      "contentRatings": {
+        "raid": "B+"
+      },
       "allContentRatings": {
         "challenge": "C+",
         "colosseum": "C",
@@ -4611,7 +4649,8 @@
       "pandoraId": "rochefort",
       "contentRatings": {
         "colosseum": "A",
-        "arena": "A"
+        "arena": "A",
+        "total_war": "B"
       },
       "allContentRatings": {
         "challenge": "F+",
@@ -4746,7 +4785,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "fleck",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "C",
@@ -5491,7 +5532,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "isabel",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B"
+      },
       "allContentRatings": {
         "challenge": "B",
         "colosseum": "D",
@@ -5611,7 +5654,10 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "pumpqueen",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B+",
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "B+",
         "colosseum": "F+",
@@ -5748,7 +5794,10 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "bihyeongrang",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B",
+        "raid": "B"
+      },
       "allContentRatings": {
         "challenge": "D",
         "colosseum": "D",
@@ -5870,7 +5919,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "nefer",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "C",
         "colosseum": "D",
@@ -5991,7 +6042,10 @@
         }
       ],
       "pandoraId": "baiken",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B",
+        "arena": "B"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "B",
@@ -6606,7 +6660,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "lionel",
-      "contentRatings": {},
+      "contentRatings": {
+        "raid": "B+"
+      },
       "allContentRatings": {
         "challenge": "C",
         "colosseum": "F+",
@@ -6848,7 +6904,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "lednas",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "F+",
@@ -6965,7 +7023,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "harpya",
-      "contentRatings": {},
+      "contentRatings": {
+        "raid": "B"
+      },
       "allContentRatings": {
         "challenge": "D",
         "colosseum": "D",
@@ -7458,7 +7518,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "borgos",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B"
+      },
       "allContentRatings": {
         "challenge": "B",
         "colosseum": "D+",
@@ -7943,7 +8005,10 @@
         }
       ],
       "pandoraId": "goblin_slayer",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B",
+        "arena": "B"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "B",
@@ -8074,7 +8139,10 @@
         }
       ],
       "pandoraId": "bakumaru",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B",
+        "arena": "B"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "B",
@@ -9606,7 +9674,10 @@
         }
       ],
       "pandoraId": "johnny",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B",
+        "arena": "B"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "B",
@@ -9981,7 +10052,8 @@
       "pandoraId": "roland",
       "contentRatings": {
         "colosseum": "A+",
-        "arena": "A+"
+        "arena": "A+",
+        "total_war": "B"
       },
       "allContentRatings": {
         "challenge": "C",
@@ -10095,8 +10167,10 @@
       "hasBookNotes": true,
       "pandoraId": "ozma",
       "contentRatings": {
+        "challenge": "B",
         "colosseum": "S",
-        "arena": "S"
+        "arena": "S",
+        "total_war": "B"
       },
       "allContentRatings": {
         "challenge": "B",
@@ -10233,7 +10307,8 @@
       "hasBookNotes": true,
       "pandoraId": "skadi",
       "contentRatings": {
-        "total_war": "A"
+        "total_war": "A",
+        "raid": "B+"
       },
       "allContentRatings": {
         "challenge": "D+",
@@ -10485,7 +10560,9 @@
       "hasBookNotes": true,
       "pandoraId": "evgenia",
       "contentRatings": {
-        "total_war": "A"
+        "challenge": "B",
+        "total_war": "A",
+        "raid": "B"
       },
       "allContentRatings": {
         "challenge": "B",
@@ -10615,6 +10692,7 @@
       "contentRatings": {
         "colosseum": "A+",
         "arena": "A+",
+        "total_war": "B",
         "raid": "A+"
       },
       "allContentRatings": {
@@ -10754,7 +10832,8 @@
       "pandoraId": "lion_mask",
       "contentRatings": {
         "colosseum": "A",
-        "arena": "A"
+        "arena": "A",
+        "total_war": "B"
       },
       "allContentRatings": {
         "challenge": "C",
@@ -11001,7 +11080,10 @@
         }
       ],
       "pandoraId": "faust",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B",
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "B",
         "colosseum": "D+",
@@ -11150,7 +11232,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "snorri",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "C+",
         "colosseum": "D",
@@ -11418,7 +11502,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "dullahan",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "D",
         "colosseum": "C+",
@@ -11555,7 +11641,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "cecilia",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "C",
         "colosseum": "D",
@@ -11676,7 +11764,11 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "otis",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B",
+        "arena": "B",
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "C",
         "colosseum": "B",
@@ -11778,6 +11870,7 @@
         }
       ],
       "contentRatings": {
+        "challenge": "B",
         "colosseum": "A",
         "arena": "A"
       },
@@ -11930,6 +12023,7 @@
       "hasBookNotes": true,
       "pandoraId": "heim",
       "contentRatings": {
+        "total_war": "B",
         "raid": "OP"
       },
       "allContentRatings": {
@@ -12053,7 +12147,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "kumori",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "C",
@@ -12173,7 +12269,11 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "fireaxe",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B+",
+        "arena": "B+",
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "B+",
@@ -12296,7 +12396,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "shuwen",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "D+",
         "colosseum": "C+",
@@ -12417,7 +12519,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "mengqi",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "D+",
@@ -12537,7 +12641,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "cain",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "D",
         "colosseum": "D+",
@@ -12658,7 +12764,10 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "athena",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B",
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "B",
         "colosseum": "D",
@@ -12794,7 +12903,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "stanya",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "C",
@@ -12918,7 +13029,9 @@
       "hasBookNotes": true,
       "pandoraId": "pumpking",
       "contentRatings": {
-        "challenge": "A"
+        "challenge": "A",
+        "total_war": "B",
+        "raid": "B"
       },
       "allContentRatings": {
         "challenge": "A",
@@ -13161,7 +13274,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "hector",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "F+",
@@ -13285,6 +13400,7 @@
       "hasBookNotes": true,
       "pandoraId": "luci",
       "contentRatings": {
+        "total_war": "B",
         "raid": "A"
       },
       "allContentRatings": {
@@ -13388,7 +13504,11 @@
           ]
         }
       ],
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B",
+        "arena": "B",
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "B",
@@ -13509,7 +13629,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "alexander",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "C+",
@@ -13630,7 +13752,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "captain",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "D",
         "colosseum": "F+",
@@ -13882,7 +14006,11 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "nari",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B",
+        "arena": "B",
+        "raid": "B"
+      },
       "allContentRatings": {
         "challenge": "C",
         "colosseum": "B",
@@ -14125,7 +14253,10 @@
         }
       ],
       "pandoraId": "may",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B+",
+        "arena": "B+"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "B+",
@@ -14387,6 +14518,7 @@
       "hasBookNotes": true,
       "pandoraId": "neulsolgil",
       "contentRatings": {
+        "total_war": "B",
         "raid": "A+"
       },
       "allContentRatings": {
@@ -14537,7 +14669,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "odin",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "D+",
         "colosseum": "D",
@@ -14637,7 +14771,10 @@
           ]
         }
       ],
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B",
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "B",
         "colosseum": "F",
@@ -14780,7 +14917,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "wolfgang",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "C",
         "colosseum": "F+",
@@ -14920,7 +15059,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "mundeok",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "F+",
@@ -15160,7 +15301,9 @@
         }
       ],
       "pandoraId": "pyrrha_nikos",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "D",
@@ -15279,7 +15422,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "yuna",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "D",
         "colosseum": "F+",
@@ -15406,7 +15551,10 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "fenrir",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B+",
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "B+",
         "colosseum": "D",
@@ -15537,7 +15685,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "vane",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "F+",
@@ -15658,7 +15808,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "achilles",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "F+",
@@ -15779,7 +15931,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "rebecca",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "F+",
@@ -15900,7 +16054,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "schula",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "D+",
         "colosseum": "F+",
@@ -16048,7 +16204,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "thor",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "F+",
@@ -16172,7 +16330,8 @@
       ],
       "pandoraId": "sahad_nautilus",
       "contentRatings": {
-        "total_war": "A"
+        "total_war": "A",
+        "raid": "B"
       },
       "allContentRatings": {
         "challenge": "F",
@@ -17147,7 +17306,10 @@
         }
       ],
       "pandoraId": "gao",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B+",
+        "arena": "B+"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "B+",
@@ -17267,7 +17429,10 @@
         }
       ],
       "pandoraId": "hols",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B+",
+        "arena": "B+"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "B+",
@@ -17397,6 +17562,8 @@
       ],
       "pandoraId": "sword_maiden",
       "contentRatings": {
+        "colosseum": "B",
+        "arena": "B",
         "raid": "A"
       },
       "allContentRatings": {
@@ -18239,7 +18406,11 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "djura",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B+",
+        "colosseum": "B+",
+        "arena": "B+"
+      },
       "allContentRatings": {
         "challenge": "B+",
         "colosseum": "B+",
@@ -18360,6 +18531,9 @@
       "hasBookNotes": true,
       "pandoraId": "hikari",
       "contentRatings": {
+        "challenge": "B",
+        "colosseum": "B+",
+        "arena": "B+",
         "raid": "A"
       },
       "allContentRatings": {
@@ -18482,6 +18656,7 @@
       ],
       "pandoraId": "primrose_azelhart",
       "contentRatings": {
+        "challenge": "B",
         "raid": "A"
       },
       "allContentRatings": {
@@ -18613,7 +18788,9 @@
       "hasBookNotes": true,
       "pandoraId": "demona",
       "contentRatings": {
-        "challenge": "A+"
+        "challenge": "A+",
+        "total_war": "B",
+        "raid": "B"
       },
       "allContentRatings": {
         "challenge": "A+",
@@ -18868,7 +19045,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "thehyss",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B+"
+      },
       "allContentRatings": {
         "challenge": "B+",
         "colosseum": "D",
@@ -19250,7 +19429,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "altair",
-      "contentRatings": {},
+      "contentRatings": {
+        "raid": "B"
+      },
       "allContentRatings": {
         "challenge": "C+",
         "colosseum": "F+",
@@ -19366,7 +19547,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "xiaohui_tang",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B"
+      },
       "allContentRatings": {
         "challenge": "B",
         "colosseum": "D+",
@@ -19833,6 +20016,9 @@
       "hasBookNotes": true,
       "pandoraId": "kaguya",
       "contentRatings": {
+        "challenge": "B",
+        "colosseum": "B",
+        "arena": "B",
         "raid": "A"
       },
       "allContentRatings": {
@@ -19952,7 +20138,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "miel",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B+"
+      },
       "allContentRatings": {
         "challenge": "B+",
         "colosseum": "D+",
@@ -20319,7 +20507,11 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "nottingham",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B",
+        "colosseum": "B+",
+        "arena": "B+"
+      },
       "allContentRatings": {
         "challenge": "B",
         "colosseum": "B+",
@@ -20439,7 +20631,9 @@
         }
       ],
       "pandoraId": "cinder_fall",
-      "contentRatings": {},
+      "contentRatings": {
+        "raid": "B+"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "F+",
@@ -20557,7 +20751,9 @@
         }
       ],
       "pandoraId": "isidro",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "D+",
@@ -22896,7 +23092,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "niven",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "D+",
         "colosseum": "F+",
@@ -24056,6 +24254,7 @@
       "hasBookNotes": true,
       "pandoraId": "milady",
       "contentRatings": {
+        "challenge": "B+",
         "colosseum": "A",
         "arena": "A",
         "total_war": "S"
@@ -24316,7 +24515,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "tess",
-      "contentRatings": {},
+      "contentRatings": {
+        "raid": "B+"
+      },
       "allContentRatings": {
         "challenge": "C",
         "colosseum": "C+",
@@ -24694,6 +24895,9 @@
       "hasBookNotes": true,
       "pandoraId": "jet",
       "contentRatings": {
+        "challenge": "B+",
+        "colosseum": "B",
+        "arena": "B",
         "total_war": "A"
       },
       "allContentRatings": {
@@ -24816,6 +25020,8 @@
       "hasBookNotes": true,
       "pandoraId": "silver",
       "contentRatings": {
+        "challenge": "B",
+        "total_war": "B",
         "raid": "A+"
       },
       "allContentRatings": {
@@ -24935,6 +25141,7 @@
       ],
       "pandoraId": "serpico",
       "contentRatings": {
+        "total_war": "B",
         "raid": "A+"
       },
       "allContentRatings": {
@@ -25061,7 +25268,8 @@
       "hasBookNotes": true,
       "pandoraId": "nene",
       "contentRatings": {
-        "total_war": "S"
+        "total_war": "S",
+        "raid": "B"
       },
       "allContentRatings": {
         "challenge": "D+",
@@ -25190,7 +25398,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "lorelei",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B"
+      },
       "allContentRatings": {
         "challenge": "B",
         "colosseum": "D",
@@ -25326,7 +25536,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "jeomrye",
-      "contentRatings": {},
+      "contentRatings": {
+        "raid": "B"
+      },
       "allContentRatings": {
         "challenge": "C+",
         "colosseum": "D",
@@ -25570,7 +25782,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "spiny",
-      "contentRatings": {},
+      "contentRatings": {
+        "raid": "B"
+      },
       "allContentRatings": {
         "challenge": "C+",
         "colosseum": "D+",
@@ -25809,7 +26023,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "luca",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B+"
+      },
       "allContentRatings": {
         "challenge": "B+",
         "colosseum": "F+",
@@ -26062,7 +26278,10 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "anima",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B+",
+        "raid": "B+"
+      },
       "allContentRatings": {
         "challenge": "B+",
         "colosseum": "D",
@@ -26182,7 +26401,10 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "svenja",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B",
+        "arena": "B"
+      },
       "allContentRatings": {
         "challenge": "C+",
         "colosseum": "B",
@@ -26435,7 +26657,10 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "olga",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B+",
+        "raid": "B"
+      },
       "allContentRatings": {
         "challenge": "B+",
         "colosseum": "F+",
@@ -26821,7 +27046,9 @@
         }
       ],
       "pandoraId": "tressa_colzione",
-      "contentRatings": {},
+      "contentRatings": {
+        "raid": "B"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "F+",
@@ -27414,7 +27641,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "spyro",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "D+",
         "colosseum": "F+",
@@ -27795,7 +28024,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "lyudmilla",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B"
+      },
       "allContentRatings": {
         "challenge": "B",
         "colosseum": "F+",
@@ -28517,7 +28748,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "bellerophon",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "F+",
@@ -29581,7 +29814,9 @@
         }
       ],
       "pandoraId": "ag02-layla",
-      "contentRatings": {},
+      "contentRatings": {
+        "raid": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "F+",
@@ -30651,7 +30886,8 @@
       "pandoraId": "nazrune",
       "contentRatings": {
         "challenge": "A",
-        "total_war": "S"
+        "total_war": "S",
+        "raid": "B+"
       },
       "allContentRatings": {
         "challenge": "A",
@@ -30773,6 +31009,8 @@
       "hasBookNotes": true,
       "pandoraId": "livea",
       "contentRatings": {
+        "challenge": "B",
+        "total_war": "B",
         "raid": "S"
       },
       "allContentRatings": {
@@ -31025,6 +31263,7 @@
       ],
       "pandoraId": "schierke",
       "contentRatings": {
+        "challenge": "B+",
         "colosseum": "A",
         "arena": "A"
       },
@@ -31393,8 +31632,10 @@
       "hasBookNotes": true,
       "pandoraId": "dorothy",
       "contentRatings": {
+        "challenge": "B",
         "colosseum": "A+",
-        "arena": "A+"
+        "arena": "A+",
+        "raid": "B"
       },
       "allContentRatings": {
         "challenge": "B",
@@ -32029,7 +32270,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "lupeow",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "D+",
         "colosseum": "D",
@@ -32164,7 +32407,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "eungaram",
-      "contentRatings": {},
+      "contentRatings": {
+        "raid": "B"
+      },
       "allContentRatings": {
         "challenge": "C+",
         "colosseum": "F+",
@@ -32306,7 +32551,11 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "korin",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B+",
+        "total_war": "B",
+        "raid": "B+"
+      },
       "allContentRatings": {
         "challenge": "B+",
         "colosseum": "C",
@@ -32784,7 +33033,11 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "medea",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B+",
+        "total_war": "B",
+        "raid": "B"
+      },
       "allContentRatings": {
         "challenge": "B+",
         "colosseum": "C",
@@ -32903,7 +33156,11 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "thalia",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B",
+        "total_war": "B",
+        "raid": "B"
+      },
       "allContentRatings": {
         "challenge": "B",
         "colosseum": "C",
@@ -33140,7 +33397,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "labelle",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B"
+      },
       "allContentRatings": {
         "challenge": "B",
         "colosseum": "D+",
@@ -33502,7 +33761,10 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "affogato",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B",
+        "raid": "B"
+      },
       "allContentRatings": {
         "challenge": "D",
         "colosseum": "F+",
@@ -33619,7 +33881,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "nicola",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "C+",
         "colosseum": "F+",
@@ -33738,7 +34002,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "éfendére",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B"
+      },
       "allContentRatings": {
         "challenge": "B",
         "colosseum": "D+",
@@ -33858,6 +34124,8 @@
       "pandoraId": "rachel",
       "contentRatings": {
         "challenge": "A",
+        "colosseum": "B",
+        "arena": "B",
         "raid": "A"
       },
       "allContentRatings": {
@@ -34847,7 +35115,10 @@
         }
       ],
       "pandoraId": "drago",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B",
+        "arena": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "B",
@@ -34947,7 +35218,9 @@
           ]
         }
       ],
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "F",
@@ -35064,7 +35337,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "prydwen",
-      "contentRatings": {},
+      "contentRatings": {
+        "raid": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "D",
@@ -35523,7 +35798,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "anzu",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B"
+      },
       "allContentRatings": {
         "challenge": "B",
         "colosseum": "F+",
@@ -36116,7 +36393,9 @@
           ]
         }
       ],
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "F",
@@ -37928,7 +38207,10 @@
         }
       ],
       "pandoraId": "fitoria",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B",
+        "arena": "B"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "B",
@@ -38058,7 +38340,10 @@
         }
       ],
       "pandoraId": "rishia_ivyred",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B+",
+        "arena": "B+"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "B+",
@@ -38845,7 +39130,8 @@
       "pandoraId": "ranee",
       "contentRatings": {
         "challenge": "A+",
-        "total_war": "S"
+        "total_war": "S",
+        "raid": "B"
       },
       "allContentRatings": {
         "challenge": "A+",
@@ -38970,6 +39256,7 @@
       "pandoraId": "haruki",
       "contentRatings": {
         "challenge": "S",
+        "total_war": "B",
         "raid": "A+"
       },
       "allContentRatings": {
@@ -39235,6 +39522,7 @@
       "hasBookNotes": true,
       "pandoraId": "halla",
       "contentRatings": {
+        "challenge": "B+",
         "colosseum": "A",
         "arena": "A",
         "total_war": "A",
@@ -39534,7 +39822,10 @@
       "hasBookNotes": true,
       "pandoraId": "shub",
       "contentRatings": {
-        "total_war": "S"
+        "colosseum": "B+",
+        "arena": "B+",
+        "total_war": "S",
+        "raid": "B"
       },
       "allContentRatings": {
         "challenge": "C",
@@ -39803,6 +40094,7 @@
       "hasBookNotes": true,
       "pandoraId": "gueronica",
       "contentRatings": {
+        "challenge": "B",
         "colosseum": "A+",
         "arena": "A+",
         "total_war": "A"
@@ -39929,6 +40221,7 @@
       ],
       "pandoraId": "ferris",
       "contentRatings": {
+        "challenge": "B",
         "colosseum": "A+",
         "arena": "A+",
         "total_war": "A"
@@ -40191,7 +40484,10 @@
       "pandoraId": "dara",
       "contentRatings": {
         "challenge": "A+",
-        "total_war": "A"
+        "colosseum": "B",
+        "arena": "B",
+        "total_war": "A",
+        "raid": "B+"
       },
       "allContentRatings": {
         "challenge": "A+",
@@ -40328,6 +40624,7 @@
       "hasBookNotes": true,
       "pandoraId": "ashley",
       "contentRatings": {
+        "challenge": "B+",
         "total_war": "S",
         "raid": "S"
       },
@@ -40481,6 +40778,10 @@
       "hasBookNotes": true,
       "pandoraId": "baharha",
       "contentRatings": {
+        "challenge": "B",
+        "colosseum": "B",
+        "arena": "B",
+        "total_war": "B",
         "raid": "A"
       },
       "allContentRatings": {
@@ -40617,6 +40918,7 @@
       "hasBookNotes": true,
       "pandoraId": "lacrimoso",
       "contentRatings": {
+        "challenge": "B+",
         "total_war": "A",
         "raid": "A+"
       },
@@ -40748,7 +41050,10 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "krampus",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B+",
+        "arena": "B+"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "B+",
@@ -40867,7 +41172,11 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "ricky",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B",
+        "arena": "B",
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "D",
         "colosseum": "B",
@@ -40988,7 +41297,10 @@
         }
       ],
       "pandoraId": "echo",
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B",
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "B",
         "colosseum": "C",
@@ -41111,7 +41423,10 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "zeus",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B",
+        "arena": "B"
+      },
       "allContentRatings": {
         "challenge": "D",
         "colosseum": "B",
@@ -41233,6 +41548,8 @@
       "pandoraId": "cream",
       "contentRatings": {
         "challenge": "S",
+        "colosseum": "B+",
+        "arena": "B+",
         "raid": "A+"
       },
       "allContentRatings": {
@@ -41356,7 +41673,10 @@
         }
       ],
       "pandoraId": "nyorori",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B",
+        "arena": "B"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "B",
@@ -41496,7 +41816,10 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "bari",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B",
+        "arena": "B"
+      },
       "allContentRatings": {
         "challenge": "C+",
         "colosseum": "B",
@@ -41599,7 +41922,9 @@
         }
       ],
       "contentRatings": {
-        "arena": "A"
+        "colosseum": "B",
+        "arena": "A",
+        "total_war": "B"
       },
       "allContentRatings": {
         "challenge": "F",
@@ -41721,6 +42046,10 @@
       "hasBookNotes": true,
       "pandoraId": "rie",
       "contentRatings": {
+        "challenge": "B+",
+        "colosseum": "B",
+        "arena": "B",
+        "total_war": "B",
         "raid": "S"
       },
       "allContentRatings": {
@@ -41856,6 +42185,7 @@
       "hasBookNotes": true,
       "pandoraId": "aria",
       "contentRatings": {
+        "total_war": "B",
         "raid": "S"
       },
       "allContentRatings": {
@@ -41975,6 +42305,7 @@
       "hasBookNotes": true,
       "pandoraId": "sfera",
       "contentRatings": {
+        "challenge": "B",
         "raid": "A+"
       },
       "allContentRatings": {
@@ -42240,6 +42571,7 @@
       "hasBookNotes": true,
       "pandoraId": "nurspy",
       "contentRatings": {
+        "challenge": "B",
         "total_war": "A",
         "raid": "A"
       },
@@ -42715,6 +43047,7 @@
       "hasBookNotes": true,
       "pandoraId": "chai",
       "contentRatings": {
+        "total_war": "B",
         "raid": "A+"
       },
       "allContentRatings": {
@@ -43224,7 +43557,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "faust_cha_pr_4_16",
-      "contentRatings": {},
+      "contentRatings": {
+        "raid": "B"
+      },
       "allContentRatings": {
         "challenge": "D",
         "colosseum": "F+",
@@ -43343,7 +43678,8 @@
       "hasBookNotes": true,
       "pandoraId": "orfeo",
       "contentRatings": {
-        "challenge": "A"
+        "challenge": "A",
+        "raid": "B"
       },
       "allContentRatings": {
         "challenge": "A",
@@ -43444,7 +43780,9 @@
           ]
         }
       ],
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B"
+      },
       "allContentRatings": {
         "challenge": "B",
         "colosseum": "F",
@@ -43544,7 +43882,9 @@
           ]
         }
       ],
-      "contentRatings": {},
+      "contentRatings": {
+        "challenge": "B"
+      },
       "allContentRatings": {
         "challenge": "B",
         "colosseum": "F",
@@ -44270,7 +44610,10 @@
         }
       ],
       "pandoraId": "souffle",
-      "contentRatings": {},
+      "contentRatings": {
+        "colosseum": "B+",
+        "arena": "B+"
+      },
       "allContentRatings": {
         "challenge": "C+",
         "colosseum": "B+",
@@ -44391,7 +44734,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "himiko",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "D",
         "colosseum": "D",
@@ -44512,7 +44857,9 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "basquiat",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F+",
         "colosseum": "F+",
@@ -44611,7 +44958,9 @@
           ]
         }
       ],
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "F",
@@ -44731,7 +45080,10 @@
       ],
       "hasBookNotes": true,
       "pandoraId": "seiren",
-      "contentRatings": {},
+      "contentRatings": {
+        "total_war": "B",
+        "raid": "B"
+      },
       "allContentRatings": {
         "challenge": "F",
         "colosseum": "F+",
@@ -44852,6 +45204,7 @@
       "hasBookNotes": true,
       "pandoraId": "beatrice",
       "contentRatings": {
+        "total_war": "B",
         "raid": "A"
       },
       "allContentRatings": {
